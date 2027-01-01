@@ -1,5 +1,8 @@
 Hi, I'm Samir. I study finance in Beirut, and I build free tools that explain money, careers and startups in plain words.
 
+**[Lebanon still dreams](https://samirkassir.me/lebanon-still-dreams/)** · [open it](https://samirkassir.me/lebanon-still-dreams/)<br>
+A plan of hope for young Lebanese. Answer six questions, then see ways to build a future, starting with staying in Lebanon.
+
 **[Mini Wealth Manager](https://github.com/samirwkassir-netizen/mini-wealth-manager)** · [try it](https://samirkassir.me/wealth)<br>
 Shows how much of your savings you can really use. I made it with Lebanon in mind, where money in the bank is not always money you can take out. Built with TypeScript and React.
 
